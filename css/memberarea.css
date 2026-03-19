@@ -1,0 +1,165 @@
+.memberarea-header {
+    align-items: center;
+    background: #37474f;
+    padding: 20px 20px;
+    color: #fff;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.memberarea-header .container {
+    max-width: 1200px;
+    /* match your theme's container width */
+    margin: 0 auto;
+    /* center it */
+    padding: 0 15px;
+    /* optional spacing on small screens */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo img {
+    max-height: 50px;
+}
+
+/* STATIC MENU - horizontal layout */
+.static-menu ul {
+    display: flex;
+    gap: 20px;
+    /* space between menu items */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.static-menu ul li {
+    position: relative;
+}
+
+
+.static-menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 300;
+    font-size: 16px;
+    padding: 8px 5px;
+    transition: color 0.3s;
+}
+
+.static-menu ul li a:hover {
+    color: #0ec2a9;
+    /* highlight color on hover */
+}
+
+/* RIGHT USER MENU */
+.user-area {
+    position: relative;
+    cursor: pointer;
+}
+
+.user-toggle:hover {
+    color: #0ec2a9;
+}
+
+.user-area:hover #user-dropdown {
+    display: block;
+}
+
+
+.user-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    padding: 30px;
+    background: #fff;
+    color: #333;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    z-index: 999;
+    border: 4px solid #0ec2a9;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    border-bottom: 1px solid gray;
+    color: inherit;
+    text-transform: uppercase;
+}
+
+#user-dropdown a:last-child {
+    border-bottom: none;
+}
+
+.dropdown a:hover {
+    color: #0ec2a9;
+}
+
+.dropdown.active {
+    display: block;
+}
+
+/* LOGIN BUTTON FOR GUESTS */
+.login-btn {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.login-btn:hover {
+    text-decoration: underline;
+}
+
+.user-avatar {
+    border-radius: 50%;
+    /* Makes it a circle */
+    width: 45px;
+    /* Ensure width & height are same */
+    height: 45px;
+    object-fit: cover;
+    /* Keeps aspect ratio and fills circle */
+    border: 2px solid #ccc;
+    /* Optional: adds a border */
+}
+
+.main-menu .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.main-menu .menu li {
+    list-style: none;
+}
+
+.main-menu .menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.main-menu .menu li a:hover {
+    color: #0ec2a9;
+}
